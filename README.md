@@ -54,6 +54,10 @@
 
 ### 📌 Featured Projects
 
+🔹 **Scoutly | Price Tracking**  
+Event-driven platform for tracking e-commerce prices featuring an isolated background scraping worker, asynchronous communication via message queues, and automated email alerts.  
+**Stack:** Spring Boot • Node.js • RabbitMQ • Angular • PostgreSQL • Docker
+
 🔹 **NexCash | Corporate Expense Management**  
 Full-stack platform with role-based access control, end-to-end JWT authentication, and automated database migrations. Containerized and deployed in a production environment.  
 **Stack:** Spring Boot • Angular • PostgreSQL • Spring Security (OAuth2) • Flyway • Docker
